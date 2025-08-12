@@ -1,0 +1,15 @@
+<div class="p-4">
+  <h2 class="text-xl font-semibold mb-3">Productos</h2>
+  <div class="space-y-2">
+    <div class="flex items-center justify-between border rounded p-2" *ngFor="let p of list">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-gray-100 rounded"></div>
+        <div>
+          <div class="font-medium">{{ p.title }}</div>
+          <div class="text-sm text-gray-600">${{ p.price }}</div>
+        </div>
+      </div>
+      <a [routerLink]="['/admin/products', p.id]" class="text-blue-700">Editar</a>
+    </div>
+  </div>
+</div>

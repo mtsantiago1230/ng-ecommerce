@@ -1,0 +1,13 @@
+<div class="container mx-auto p-4" *ngIf="product as p">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div>
+      <img [src]="p.image" width="600" height="600" alt="{{ p.title }}" />
+    </div>
+    <div>
+      <h2 class="text-2xl font-semibold mb-2">{{ p.title }}</h2>
+      <div class="text-blue-700 text-xl font-bold mb-4">${{ p.price }}</div>
+      <p class="mb-6">{{ p.description }}</p>
+      <button class="bg-emerald-600 text-white px-4 py-2 rounded" (click)="addToCart()">Agregar al carrito</button>
+    </div>
+  </div>
+</div>

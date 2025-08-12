@@ -1,0 +1,8 @@
+<div class="border rounded p-3 flex flex-col gap-2">
+  <a [routerLink]="['/product', id]">
+    <img [ngSrc]="image" width="400" height="400" alt="{{ title }}" class="rounded bg-gray-100" />
+  </a>
+  <a [routerLink]="['/product', id]" class="font-medium line-clamp-2">{{ title }}</a>
+  <div class="text-blue-700 font-semibold">${{ price }}</div>
+  <button class="bg-emerald-600 text-white px-3 py-2 rounded" (click)="addToCart()">Agregar al carrito</button>
+</div>
